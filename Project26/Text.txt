@@ -1,0 +1,7 @@
+Hello world
+Programming in C++
+Student of university
+Short
+Veryverylongword test
+Coding is fun
+Last line here
